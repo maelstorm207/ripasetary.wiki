@@ -33,21 +33,21 @@ _В качестве значений в JSON могут быть использ
 
 ## Вывод информации на страницу 
 
-`	<p id="Alex"></p> 
-<script> 
-var example = '{' +
-'"P1":[' +
-  '{ "description" : "Поток персонала 1",'+
-    '"title" : "P1_1"'+
-  '},'+
-  '{ "description" : "Поток персонала 2",'+
-    '"title" : "P1_2 "'+
-  '},'+
-  '{ "description" : "Поток персонала 3",'+
-    '"title" : "P1_3"'+
-  '}]}';
-obj = JSON.parse(example); 
-document.getElementById("Alex").innerHTML = 
-obj.P1[1].description;
-alert("");
-</script>`
+`	<p id="Alex"></p> `<br>
+`<script> `<br>
+`var example = '{' +`<br>
+`'"P1":[' +`<br>
+ ` '{ "description" : "Поток персонала 1",'+`<br>
+`    '"title" : "P1_1"'+`<br>
+`  '},'+`<br>
+`  '{ "description" : "Поток персонала 2",'+`<br>
+`    '"title" : "P1_2 "'+`<br>
+`  '},'+`<br>
+`  '{ "description" : "Поток персонала 3",'+`<br>
+`    '"title" : "P1_3"'+`<br>
+`  '}]}';`<br>
+`obj = JSON.parse(example); `<br>
+`document.getElementById("Alex").innerHTML = `<br>
+`obj.P1[1].description;`<br>
+`alert("");`<br>
+`</script>`<br>
